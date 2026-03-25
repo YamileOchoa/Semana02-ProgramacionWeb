@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Estudiantes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 2rem;
+            color: #222;
+        }
+
+        nav a {
+            margin-right: 1rem;
+            text-decoration: none;
+            color: #444;
+        }
+
+        nav a:hover {
+            color: #000;
+        }
+
+        h1 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 600px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ccc;
+            padding: 0.6rem 1rem;
+            text-align: left;
+        }
+
+        th {
+            background: #333;
+            color: white;
+            font-weight: normal;
+        }
+
+        tr:nth-child(even) {
+            background: #f9f9f9;
+        }
+
+        .destacado {
+            background: #e8f5e9;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <a href="/">Inicio</a>
+        <a href="/about">Acerca de</a>
+        <a href="/students">Estudiantes</a>
+    </nav>
+    <hr>
+    <h1>Lista de Estudiantes</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Nombre</th>
+                <th>Nota</th>
+            </tr>
+        </thead>
+        <tbody>
+            {{#each students}}
+            <tr {{#if this.aprobado}}class="destacado" {{/if}}>
+                <td>{{@index}}</td>
+                <td>{{this.nombre}}</td>
+                <td>{{this.nota}}</td>
+            </tr>
+            {{/each}}
+        </tbody>
+    </table>
+    <p><small>Las filas resaltadas tienen nota mayor a 15.</small></p>
+</body>
+
+</html>

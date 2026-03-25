@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Acerca de</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 2rem;
+        }
+
+        .info-card {
+            background: #f4f4f4;
+            padding: 1rem;
+            border-radius: 8px;
+            max-width: 400px;
+        }
+
+        nav a {
+            margin-right: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <a href="/">Inicio</a>
+        <a href="/about">Acerca de</a>
+        <a href="/students">Estudiantes</a>
+    </nav>
+    <hr>
+    <h1>Acerca de</h1>
+    <div class="info-card">
+        <p><strong>Curso:</strong> {{course}}</p>
+        <p><strong>Profesor:</strong> {{teacher}}</p>
+        <p><strong>Fecha:</strong> {{date}}</p>
+        <p><strong>Sección:</strong> {{section}}</p>
+    </div>
+</body>
+
+</html>
